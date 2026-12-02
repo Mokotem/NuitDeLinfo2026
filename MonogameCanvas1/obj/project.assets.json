@@ -1,0 +1,493 @@
+{
+  "version": 4,
+  "targets": {
+    "net480": {
+      "Bridge/17.10.1": {
+        "type": "package",
+        "dependencies": {
+          "Bridge.Min": "17.10.1"
+        }
+      },
+      "Bridge.Core/17.10.1": {
+        "type": "package",
+        "compile": {
+          "lib/net40/Bridge.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net40/Bridge.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Bridge.Min/17.10.1": {
+        "type": "package",
+        "dependencies": {
+          "Bridge.Core": "17.10.1"
+        },
+        "build": {
+          "build/Bridge.Min.targets": {}
+        }
+      },
+      "MonoGame.Content.Builder/3.7.0.9": {
+        "type": "package",
+        "build": {
+          "build/MonoGame.Content.Builder.targets": {}
+        }
+      },
+      "MonoGame.Framework.Bridge/3.7.0.2": {
+        "type": "package",
+        "dependencies": {
+          "Bridge": "17.2.0",
+          "Retyped.dom": "2.8.6733",
+          "Retyped.gamepad": "0.1.6733",
+          "Retyped.webgl-ext": "0.1.6733",
+          "Retyped.webgl2": "0.1.6733"
+        },
+        "compile": {
+          "lib/net47/MonoGame.Framework.dll": {}
+        },
+        "runtime": {
+          "lib/net47/MonoGame.Framework.dll": {}
+        },
+        "build": {
+          "build/MonoGame.Framework.Bridge.targets": {}
+        }
+      },
+      "Retyped.Core/1.6.6733": {
+        "type": "package",
+        "dependencies": {
+          "Bridge.Core": "17.1.0"
+        },
+        "compile": {
+          "lib/net40/Retyped.Core.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net40/Retyped.Core.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Retyped.dom/2.8.6733": {
+        "type": "package",
+        "dependencies": {
+          "Retyped.es5": "2.8.6733"
+        },
+        "compile": {
+          "lib/net40/Retyped.dom.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net40/Retyped.dom.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Retyped.es5/2.8.6733": {
+        "type": "package",
+        "dependencies": {
+          "Retyped.Core": "1.6.6733"
+        },
+        "compile": {
+          "lib/net40/Retyped.es5.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net40/Retyped.es5.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Retyped.gamepad/0.1.6733": {
+        "type": "package",
+        "dependencies": {
+          "Retyped.dom": "2.8.6733"
+        },
+        "compile": {
+          "lib/net40/Retyped.gamepad.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net40/Retyped.gamepad.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Retyped.webgl-ext/0.1.6733": {
+        "type": "package",
+        "dependencies": {
+          "Retyped.dom": "2.8.6733"
+        },
+        "compile": {
+          "lib/net40/Retyped.webgl-ext.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net40/Retyped.webgl-ext.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Retyped.webgl2/0.1.6733": {
+        "type": "package",
+        "dependencies": {
+          "Retyped.dom": "2.8.6733"
+        },
+        "compile": {
+          "lib/net40/Retyped.webgl2.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net40/Retyped.webgl2.dll": {
+            "related": ".xml"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Bridge/17.10.1": {
+      "sha512": "RBmPyeemxACXgNyVKyKRRoZTFX428wVYCx36qID+RNVQf+5uadz9EE5uEzEujf8ixefMtHnZmf79+aDybtMb+Q==",
+      "type": "package",
+      "path": "bridge/17.10.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "README.md",
+        "bridge.17.10.1.nupkg.sha512",
+        "bridge.nuspec",
+        "content/bridge.json"
+      ]
+    },
+    "Bridge.Core/17.10.1": {
+      "sha512": "N7BD8Ci+2Bas9hS02fHfOQ2M750tVLe/bR+8Dz76ED+oT44GJV3aqsJdn9dd32AtIa6oy1UhP2q0lVy1Ooml4g==",
+      "type": "package",
+      "path": "bridge.core/17.10.1",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "README.md",
+        "bridge.core.17.10.1.nupkg.sha512",
+        "bridge.core.nuspec",
+        "lib/net40/Bridge.dll",
+        "lib/net40/Bridge.xml",
+        "lib/net40/pdb/Bridge.pdb",
+        "tools/install.ps1"
+      ]
+    },
+    "Bridge.Min/17.10.1": {
+      "sha512": "tlbF607WNpbCYDlLwjOiPDrP1RlJp/3TpAGb6W2hytvezLvfXq9BAMvbKuwpVu66JnisXrlv/bgftUQ5Tte/Qg==",
+      "type": "package",
+      "path": "bridge.min/17.10.1",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "README.md",
+        "bridge.min.17.10.1.nupkg.sha512",
+        "bridge.min.nuspec",
+        "build/Bridge.Min.targets",
+        "tools/AjaxMin.dll",
+        "tools/Bridge.Builder.v17.dll",
+        "tools/Bridge.Contract.dll",
+        "tools/Bridge.Translator.dll",
+        "tools/ICSharpCode.NRefactory.CSharp.dll",
+        "tools/ICSharpCode.NRefactory.Cecil.dll",
+        "tools/ICSharpCode.NRefactory.dll",
+        "tools/Microsoft.Build.Framework.dll",
+        "tools/Microsoft.Build.Utilities.Core.dll",
+        "tools/Microsoft.Build.dll",
+        "tools/Microsoft.CodeAnalysis.CSharp.dll",
+        "tools/Microsoft.CodeAnalysis.dll",
+        "tools/Mono.Cecil.Mdb.dll",
+        "tools/Mono.Cecil.Pdb.dll",
+        "tools/Mono.Cecil.Rocks.dll",
+        "tools/Mono.Cecil.dll",
+        "tools/Newtonsoft.Json.dll",
+        "tools/Object.Net.Utilities.dll",
+        "tools/System.AppContext.dll",
+        "tools/System.Collections.Immutable.dll",
+        "tools/System.Composition.AttributedModel.dll",
+        "tools/System.Composition.Convention.dll",
+        "tools/System.Composition.Hosting.dll",
+        "tools/System.Composition.Runtime.dll",
+        "tools/System.Composition.TypedParts.dll",
+        "tools/System.Console.dll",
+        "tools/System.Diagnostics.FileVersionInfo.dll",
+        "tools/System.Diagnostics.StackTrace.dll",
+        "tools/System.IO.Compression.dll",
+        "tools/System.IO.FileSystem.Primitives.dll",
+        "tools/System.IO.FileSystem.dll",
+        "tools/System.Reflection.Metadata.dll",
+        "tools/System.Runtime.InteropServices.RuntimeInformation.dll",
+        "tools/System.Security.Cryptography.Algorithms.dll",
+        "tools/System.Security.Cryptography.Encoding.dll",
+        "tools/System.Security.Cryptography.Primitives.dll",
+        "tools/System.Security.Cryptography.X509Certificates.dll",
+        "tools/System.Text.Encoding.CodePages.dll",
+        "tools/System.Threading.Tasks.Dataflow.dll",
+        "tools/System.Threading.Thread.dll",
+        "tools/System.ValueTuple.dll",
+        "tools/System.Xml.ReaderWriter.dll",
+        "tools/System.Xml.XPath.XDocument.dll",
+        "tools/System.Xml.XPath.dll",
+        "tools/System.Xml.XmlDocument.dll",
+        "tools/TopologicalSorting.dll",
+        "tools/bridge.exe"
+      ]
+    },
+    "MonoGame.Content.Builder/3.7.0.9": {
+      "sha512": "AAt9ns5w6c9JkZFC2UC+nB8v+kTDgRP1ONaB5lLSfzBhrGULUoNwMxiRAzi7GlPVj5yynu3PHNi8kZTOUIdF9g==",
+      "type": "package",
+      "path": "monogame.content.builder/3.7.0.9",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "build/MGCB.zip",
+        "build/MGCB/.signature.p7s",
+        "build/MGCB/MonoGame.Content.Builder.Windows.nuspec",
+        "build/MGCB/[Content_Types].xml",
+        "build/MGCB/_rels/.rels",
+        "build/MGCB/build/ATI.TextureConverter.dll",
+        "build/MGCB/build/ATI.TextureConverter.dll.config",
+        "build/MGCB/build/Assimp64.dll",
+        "build/MGCB/build/AssimpNet.dll",
+        "build/MGCB/build/AssimpNet.dll.config",
+        "build/MGCB/build/AssimpNet.pdb",
+        "build/MGCB/build/CppNet.dll",
+        "build/MGCB/build/FreeImage.dll",
+        "build/MGCB/build/FreeImageNET.dll",
+        "build/MGCB/build/MGCB.exe",
+        "build/MGCB/build/MGCB.exe.config",
+        "build/MGCB/build/MGCB.xml",
+        "build/MGCB/build/MonoGame.Framework.Content.Pipeline.dll",
+        "build/MGCB/build/MonoGame.Framework.Content.Pipeline.xml",
+        "build/MGCB/build/MonoGame.Framework.dll",
+        "build/MGCB/build/MonoGame.Framework.xml",
+        "build/MGCB/build/Nvidia.TextureTools.dll",
+        "build/MGCB/build/Nvidia.TextureTools.dll.config",
+        "build/MGCB/build/PVRTexLibNET.dll",
+        "build/MGCB/build/PVRTexLibNET.dll.config",
+        "build/MGCB/build/PVRTexLibWrapper.dll",
+        "build/MGCB/build/SharpDX.D3DCompiler.dll",
+        "build/MGCB/build/SharpDX.D3DCompiler.xml",
+        "build/MGCB/build/SharpDX.DXGI.dll",
+        "build/MGCB/build/SharpDX.DXGI.xml",
+        "build/MGCB/build/SharpDX.Direct2D1.dll",
+        "build/MGCB/build/SharpDX.Direct2D1.xml",
+        "build/MGCB/build/SharpDX.Direct3D11.dll",
+        "build/MGCB/build/SharpDX.Direct3D11.xml",
+        "build/MGCB/build/SharpDX.MediaFoundation.dll",
+        "build/MGCB/build/SharpDX.MediaFoundation.xml",
+        "build/MGCB/build/SharpDX.XAudio2.dll",
+        "build/MGCB/build/SharpDX.XAudio2.xml",
+        "build/MGCB/build/SharpDX.XInput.dll",
+        "build/MGCB/build/SharpDX.XInput.xml",
+        "build/MGCB/build/SharpDX.dll",
+        "build/MGCB/build/SharpDX.xml",
+        "build/MGCB/build/SharpFont.dll",
+        "build/MGCB/build/ffmpeg.exe",
+        "build/MGCB/build/ffprobe.exe",
+        "build/MGCB/build/freetype6.dll",
+        "build/MGCB/build/libmojoshader_64.dll",
+        "build/MGCB/build/nvtt.dll",
+        "build/MonoGame.Content.Builder.targets",
+        "monogame.content.builder.3.7.0.9.nupkg.sha512",
+        "monogame.content.builder.nuspec",
+        "tasks/net46/MonoGame.Content.Builder.dll",
+        "tasks/netstandard2.0/MonoGame.Content.Builder.dll"
+      ]
+    },
+    "MonoGame.Framework.Bridge/3.7.0.2": {
+      "sha512": "DFw3bkCmlvWSvbLYUGk53ho2KgBd2mwmUsm1EYDVkK3MvJEuW10JvPX4xvi973F37f/xzvwYTcZJDbF7mcUiug==",
+      "type": "package",
+      "path": "monogame.framework.bridge/3.7.0.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "build/MonoGame.Framework.Bridge.targets",
+        "lib/net47/MonoGame.Framework.dll",
+        "monogame.framework.bridge.3.7.0.2.nupkg.sha512",
+        "monogame.framework.bridge.nuspec"
+      ]
+    },
+    "Retyped.Core/1.6.6733": {
+      "sha512": "Gnc7oVSMxyWvgWxFMGVwaY7zsSE9J4aednCjsGYoauvU5GLQJYLa6UZ9dtpeeS5CvEnny6rZNhNJOn9qz/aXNQ==",
+      "type": "package",
+      "path": "retyped.core/1.6.6733",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "lib/net40/Retyped.Core.dll",
+        "lib/net40/Retyped.Core.xml",
+        "retyped.core.1.6.6733.nupkg.sha512",
+        "retyped.core.nuspec"
+      ]
+    },
+    "Retyped.dom/2.8.6733": {
+      "sha512": "SgZ6ZkpLpFSfJWOO6CHKcKw1Mj7A2cjklyvRiUhft5j+7yvCx3t1H9zicCuDxyE2kc/FafCV0BV9aeQTp+HVeQ==",
+      "type": "package",
+      "path": "retyped.dom/2.8.6733",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "lib/net40/Retyped.dom.dll",
+        "lib/net40/Retyped.dom.xml",
+        "retyped.dom.2.8.6733.nupkg.sha512",
+        "retyped.dom.nuspec"
+      ]
+    },
+    "Retyped.es5/2.8.6733": {
+      "sha512": "whe7wfp1Ge7RH7FlR2s1Br8AGcD60flmYQmPYN/Rr9hGJsYyMd5CrzgyLoAQAxiv0/WOcfJNtDd5OQT9ookTQw==",
+      "type": "package",
+      "path": "retyped.es5/2.8.6733",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "lib/net40/Retyped.es5.dll",
+        "lib/net40/Retyped.es5.xml",
+        "retyped.es5.2.8.6733.nupkg.sha512",
+        "retyped.es5.nuspec"
+      ]
+    },
+    "Retyped.gamepad/0.1.6733": {
+      "sha512": "+z1hPBEHmeEwhxeG6xzcMuzKmbA80uVPGn/XW+lspL5Wg6R6ulKVjDGipjJUKlprsnsA52Bk5bIWELBBDV6R4g==",
+      "type": "package",
+      "path": "retyped.gamepad/0.1.6733",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "lib/net40/Retyped.gamepad.dll",
+        "lib/net40/Retyped.gamepad.xml",
+        "retyped.gamepad.0.1.6733.nupkg.sha512",
+        "retyped.gamepad.nuspec"
+      ]
+    },
+    "Retyped.webgl-ext/0.1.6733": {
+      "sha512": "jxdXZOJEkuA68S/EI0vPwBlUV8BhlpGFX+ON27mr1bP9lEiSjhQHNgenK58iselLH0H354HhNsdHnxXyBLdgtA==",
+      "type": "package",
+      "path": "retyped.webgl-ext/0.1.6733",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "lib/net40/Retyped.webgl-ext.dll",
+        "lib/net40/Retyped.webgl-ext.xml",
+        "retyped.webgl-ext.0.1.6733.nupkg.sha512",
+        "retyped.webgl-ext.nuspec"
+      ]
+    },
+    "Retyped.webgl2/0.1.6733": {
+      "sha512": "5prtBk5nZs7v/60Pdw1BLa2SVIAoeKLJ+6hNbtPbUqp//CfrU2RRBc33X1sLzU6le5dB8f+T3TjuJCdheXRbSw==",
+      "type": "package",
+      "path": "retyped.webgl2/0.1.6733",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "lib/net40/Retyped.webgl2.dll",
+        "lib/net40/Retyped.webgl2.xml",
+        "retyped.webgl2.0.1.6733.nupkg.sha512",
+        "retyped.webgl2.nuspec"
+      ]
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net480": [
+      "Bridge >= 17.10.1",
+      "MonoGame.Content.Builder >= 3.7.0.9",
+      "MonoGame.Framework.Bridge >= 3.7.0.2",
+      "Retyped.dom >= 2.8.6733"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Romain\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "D:\\Romain\\fluff\\Monogame\\Projects\\NuitDeLinfo2026\\MonogameCanvas1\\MonogameCanvas1.csproj",
+      "projectName": "MonogameCanvas1",
+      "projectPath": "D:\\Romain\\fluff\\Monogame\\Projects\\NuitDeLinfo2026\\MonogameCanvas1\\MonogameCanvas1.csproj",
+      "packagesPath": "C:\\Users\\Romain\\.nuget\\packages\\",
+      "outputPath": "D:\\Romain\\fluff\\Monogame\\Projects\\NuitDeLinfo2026\\MonogameCanvas1\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\Romain\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net480"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net480": {
+          "framework": "net48",
+          "targetAlias": "net480",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "11.0.100"
+    },
+    "frameworks": {
+      "net480": {
+        "framework": "net48",
+        "targetAlias": "net480",
+        "dependencies": {
+          "Bridge": {
+            "target": "Package",
+            "version": "[17.10.1, )"
+          },
+          "MonoGame.Content.Builder": {
+            "target": "Package",
+            "version": "[3.7.0.9, )"
+          },
+          "MonoGame.Framework.Bridge": {
+            "target": "Package",
+            "version": "[3.7.0.2, )"
+          },
+          "Retyped.dom": {
+            "target": "Package",
+            "version": "[2.8.6733, )"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100\\RuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

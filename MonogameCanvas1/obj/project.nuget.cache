@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "UmbWR+gAd0Q=",
+  "success": true,
+  "projectFilePath": "D:\\Romain\\fluff\\Monogame\\Projects\\NuitDeLinfo2026\\MonogameCanvas1\\MonogameCanvas1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Romain\\.nuget\\packages\\bridge\\17.10.1\\bridge.17.10.1.nupkg.sha512",
+    "C:\\Users\\Romain\\.nuget\\packages\\bridge.core\\17.10.1\\bridge.core.17.10.1.nupkg.sha512",
+    "C:\\Users\\Romain\\.nuget\\packages\\bridge.min\\17.10.1\\bridge.min.17.10.1.nupkg.sha512",
+    "C:\\Users\\Romain\\.nuget\\packages\\monogame.content.builder\\3.7.0.9\\monogame.content.builder.3.7.0.9.nupkg.sha512",
+    "C:\\Users\\Romain\\.nuget\\packages\\monogame.framework.bridge\\3.7.0.2\\monogame.framework.bridge.3.7.0.2.nupkg.sha512",
+    "C:\\Users\\Romain\\.nuget\\packages\\retyped.core\\1.6.6733\\retyped.core.1.6.6733.nupkg.sha512",
+    "C:\\Users\\Romain\\.nuget\\packages\\retyped.dom\\2.8.6733\\retyped.dom.2.8.6733.nupkg.sha512",
+    "C:\\Users\\Romain\\.nuget\\packages\\retyped.es5\\2.8.6733\\retyped.es5.2.8.6733.nupkg.sha512",
+    "C:\\Users\\Romain\\.nuget\\packages\\retyped.gamepad\\0.1.6733\\retyped.gamepad.0.1.6733.nupkg.sha512",
+    "C:\\Users\\Romain\\.nuget\\packages\\retyped.webgl-ext\\0.1.6733\\retyped.webgl-ext.0.1.6733.nupkg.sha512",
+    "C:\\Users\\Romain\\.nuget\\packages\\retyped.webgl2\\0.1.6733\\retyped.webgl2.0.1.6733.nupkg.sha512"
+  ],
+  "logs": []
+}

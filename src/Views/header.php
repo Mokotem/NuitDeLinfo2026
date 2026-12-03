@@ -7,7 +7,7 @@
 <!DOCTYPE html>
 <head>
     <title>
-        GGC<?=$_title?>
+        Le musée de la domination : <?=$_title?>
     </title>
     <link href="web/css/main.css" rel="stylesheet" />
     <link rel="icon" href="images/"/>  <!-- A compléter -->

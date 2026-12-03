@@ -91,7 +91,7 @@ abstract class BaseControler
         }
         else
         {
-            $_title = " > $directory";
+            $_title = "$directory";
             require __DIR__ . "/../Views/header.php";
 
             extract($args);

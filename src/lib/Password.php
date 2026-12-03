@@ -1,6 +1,6 @@
 <?php
 
-namespace GachaGameCreator\lib;
+namespace NDI\lib;
 
 class Password
 {

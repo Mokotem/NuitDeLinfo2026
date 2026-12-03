@@ -1,6 +1,6 @@
 <?php
 
-namespace GachaGameCreator\Modele;
+namespace NDI\Modele;
 
 class Session
 {

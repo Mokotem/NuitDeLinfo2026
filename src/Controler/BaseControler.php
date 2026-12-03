@@ -1,12 +1,12 @@
 <?php
 
-namespace GachaGameCreator\Controler;
+namespace NDI\Controler;
 
-use GachaGameCreator\Modele\Repositories\Connexion;
-use GachaGameCreator\Modele\Session;
-use GachaGameCreator\Service\Errors\ActionNotFoundError;
-use GachaGameCreator\Service\Errors\BroNotFoundError;
-use GachaGameCreator\Service\Errors\GGCError;
+use NDI\Modele\Repositories\Connexion;
+use NDI\Modele\Session;
+use NDI\Service\Errors\ActionNotFoundError;
+use NDI\Service\Errors\BroNotFoundError;
+use NDI\Service\Errors\GGCError;
 use PDOException;
 use PDOStatement;
 
@@ -19,7 +19,7 @@ abstract class BaseControler
             $bro = "Home";
         }
 
-        $cont = "GachaGameCreator\\Controler\\". ucfirst($bro)."Controler";
+        $cont = "NDI\\Controler\\". ucfirst($bro)."Controler";
 
         if (!class_exists($cont))
         {

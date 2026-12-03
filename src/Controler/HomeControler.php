@@ -1,8 +1,8 @@
 <?php
 
-namespace GachaGameCreator\Controler;
+namespace NDI\Controler;
 
-use GachaGameCreator\Controler\BaseControler;
+use NDI\Controler\BaseControler;
 
 
 class HomeControler extends BaseControler

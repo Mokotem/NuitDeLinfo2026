@@ -9,7 +9,7 @@
     <title>
         GGC<?=$_title?>
     </title>
-    <link href="main.css" rel="stylesheet" />
-    <link rel="icon" href="content/money.png"/>
+    <link href="web/css/main.css" rel="stylesheet" />
+    <link rel="icon" href="images/"/>  <!-- A compléter -->
 </head>
 

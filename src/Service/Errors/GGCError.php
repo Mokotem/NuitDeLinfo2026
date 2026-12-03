@@ -1,6 +1,6 @@
 <?php
 
-namespace GachaGameCreator\Service\Errors;
+namespace NDI\Service\Errors;
 
 class GGCError
 {
@@ -91,19 +91,6 @@ class ActionNotFoundError extends GGCError
             "What are you trying to do ?",
             "1973836524761592284",
             "G2R52rfbwAAx0Pz"
-        );
-    }
-}
-
-class BroNotFoundError extends GGCError
-{
-    public function __construct(string $controler)
-    {
-        parent::__construct(
-            "There is no dude named \"".self::press($controler)."\".",
-            "yea.",
-            "1965128691283099701",
-            "G0WKIQJacAALXsR"
         );
     }
 }

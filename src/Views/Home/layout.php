@@ -14,7 +14,7 @@
         <main>
             <?php
 
-            if (strlen($message) > 1)
+            if (strlen($message ?? "") > 1)
             {
                 require(__DIR__ . "/../displayMessage.php");
             }

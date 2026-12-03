@@ -1,6 +1,6 @@
 
 <h1>
-    Hello!
+    Page d'acceuil
 </h1>
 
 <div class="line"></div>
@@ -13,9 +13,3 @@
 </section>
 
 <div class="line"></div>
-
-<section>
-    <h2>
-        Section 2
-    </h2>
-</section>

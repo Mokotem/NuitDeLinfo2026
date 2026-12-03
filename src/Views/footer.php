@@ -8,3 +8,7 @@
         <a class="fat" href="">About</a>
     </div>
 </footer>
+
+
+<script src="web/scripts/Timer.js">
+</script>

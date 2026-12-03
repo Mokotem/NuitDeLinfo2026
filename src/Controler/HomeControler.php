@@ -19,9 +19,8 @@ class HomeControler extends BaseControler
         $this->showp("homeView.php");
     }
 
-    public function confirmPassword()
-    {
-        $this->showp("confirmPassword.html");
+    public function debugTimer(){
+        $this->showp("TimerDebug.php");
     }
 
     /**

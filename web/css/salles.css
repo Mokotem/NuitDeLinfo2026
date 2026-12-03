@@ -2,6 +2,16 @@
 
 #resultatConjecture
 {
-    width: 480px;
-    height: 360px;
+    width: 360px;
+    height: 240px;
+    margin: 0px auto;
+    background-color: antiquewhite;
 }
+
+#resultatConjecture div
+{
+    margin: auto;
+    text-align: center;
+    vertical-align: middle;
+}
+

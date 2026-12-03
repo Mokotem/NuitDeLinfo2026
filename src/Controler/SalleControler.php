@@ -48,8 +48,8 @@ class SalleControler extends BaseControler
 
         $this->showp("salle3.php",
         [
-            "conjecture" => $conjecture,
-            "nomConjecture" => $nom
+            "resconjecture" => $conjecture,
+            "conjecture" => $nom
         ]);
     }
 }

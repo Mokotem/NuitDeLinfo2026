@@ -1,5 +1,6 @@
 <?php
 
+$ESCAPE = true;
 
 require_once __DIR__ . "/src/lib/Psr4AutoloaderClass.php";
 

@@ -27,7 +27,7 @@
             </div>
         </main>
         <?php
-        require __DIR__."/../footer.html";
+        require __DIR__."/../footer.php";
         ?>
     </div>
 </body>

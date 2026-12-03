@@ -24,11 +24,6 @@ class HomeControler extends BaseControler
         $this->showp("confirmPassword.html");
     }
 
-    public function gachas()
-    {
-
-    }
-
     /**
      * @inheritDoc
      */

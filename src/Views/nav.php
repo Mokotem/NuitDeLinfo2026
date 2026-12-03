@@ -7,7 +7,4 @@ use NDI\Modele\Session;
     <div>
         <a href="?bro=home">Home</a>
     </div>
-    <div>
-        <a href="?bro=home">Home</a>
-    </div>
 </nav>

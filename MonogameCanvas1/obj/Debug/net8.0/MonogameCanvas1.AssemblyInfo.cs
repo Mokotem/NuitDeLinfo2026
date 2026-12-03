@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MonogameCanvas1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+594f39b3f419c8ce2fc6531b309d48267a83f477")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+789b3038285219f56b048118f2fef067c84427c7")]
 [assembly: System.Reflection.AssemblyProductAttribute("MonogameCanvas1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MonogameCanvas1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,6 +1,0 @@
-D:\Romain\fluff\Monogame\Projects\NuitDeLinfo2026\MonogameCanvas1\obj\Debug\net5.0\MonogameCanvas1.csproj.AssemblyReference.cache
-D:\Romain\fluff\Monogame\Projects\NuitDeLinfo2026\MonogameCanvas1\obj\Debug\net5.0\MonogameCanvas1.GeneratedMSBuildEditorConfig.editorconfig
-D:\Romain\fluff\Monogame\Projects\NuitDeLinfo2026\MonogameCanvas1\obj\Debug\net5.0\MonogameCanvas1.AssemblyInfoInputs.cache
-D:\Romain\fluff\Monogame\Projects\NuitDeLinfo2026\MonogameCanvas1\obj\Debug\net5.0\MonogameCanvas1.AssemblyInfo.cs
-D:\Romain\fluff\Monogame\Projects\NuitDeLinfo2026\MonogameCanvas1\obj\Debug\net5.0\MonogameCanvas1.csproj.CoreCompileInputs.cache
-D:\Romain\fluff\Monogame\Projects\NuitDeLinfo2026\MonogameCanvas1\obj\Debug\net5.0\MonogameCanvas1.sourcelink.json

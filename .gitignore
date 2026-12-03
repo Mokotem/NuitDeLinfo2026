@@ -3,4 +3,6 @@
 *.ini
 .vs/
 .idea/
+bin/
+obj/
 *.dll

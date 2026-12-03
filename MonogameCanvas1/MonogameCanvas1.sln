@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MonogameCanvas1", "MonogameCanvas1.csproj", "{EFC4FD12-9F7C-4F78-A273-86B3DE998A48}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EFC4FD12-9F7C-4F78-A273-86B3DE998A48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFC4FD12-9F7C-4F78-A273-86B3DE998A48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFC4FD12-9F7C-4F78-A273-86B3DE998A48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFC4FD12-9F7C-4F78-A273-86B3DE998A48}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {180D0AE3-C1EA-4B79-B55D-4B24E07EC668}
+	EndGlobalSection
+EndGlobal

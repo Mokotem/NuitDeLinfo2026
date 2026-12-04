@@ -2,6 +2,8 @@
 
 namespace NDI\Modele;
 
+use NDI\lib\Timer;
+
 class Session
 {
     private static ?Session $instance = null;
@@ -15,17 +17,30 @@ class Session
             throw new \Exception("La session n'a pas réussi à démarrer.");
         }
 
-        if (!isset($_SESSION["lastConnexion"]) || time() - $_SESSION["lastConnexion"] > 86400)
+        if (!isset($_SESSION["lastConnexion"]) || time() - $_SESSION["lastConnexion"] > 14400)  // 4 heures
         {
             session_unset();
+            $this->set("escape", false);
         }
 
         $_SESSION["lastConnexion"] = time();
     }
 
-    public function active() : bool
+    public function estEnEscapeRoom() : bool
     {
-        return $this->has("idPlayer");
+        return $this->get("escape");
+    }
+
+    public function startEscapeRoom()
+    {
+        $this->set("escape", true);
+        Timer::getInstance()->reset();
+    }
+
+    public function timerFini()
+    {
+        return $this->estEnEscapeRoom()
+            && Timer::timerFinished();
     }
 
     public static function getInstance() : Session

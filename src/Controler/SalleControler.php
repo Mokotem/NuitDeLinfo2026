@@ -3,6 +3,7 @@
 namespace NDI\Controler;
 
 use NDI\Modele\Conjecture;
+use NDI\Modele\Session;
 use NDI\Service\PuzzleEncryptage;
 use NDI\Service\SolveurConjecture;
 
@@ -15,6 +16,12 @@ class SalleControler extends BaseControler
 
     public function defaultAction()
     {
+        if (Session::getInstance()->timerFini())
+        {
+            $this->showp("../endings/badInding.php");
+            return;
+        }
+
         if (isset($_GET["num"]))
         {
             switch ($_GET["num"])
@@ -40,6 +47,12 @@ class SalleControler extends BaseControler
 
     public function salle3()
     {
+        if (Session::getInstance()->timerFini())
+        {
+            $this->showp("../endings/badInding.php");
+            return;
+        }
+
         $conjecture = Conjecture::Aucun;
         $nom = "";
         if (isset($_POST["conjecture"]))
@@ -58,6 +71,12 @@ class SalleControler extends BaseControler
 
     private function salle1()
     {
+        if (Session::getInstance()->timerFini())
+        {
+            $this->showp("../endings/badInding.php");
+            return;
+        }
+
         $solveur = new PuzzleEncryptage("salut","az");
 
         $this->showp("salle1/salle1.php",

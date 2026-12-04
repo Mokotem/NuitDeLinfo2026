@@ -8,8 +8,6 @@ use NDI\Modele\Session;
 
 class HomeControler extends BaseControler
 {
-
-
     public function __construct()
     {
         parent::__construct("Home");
@@ -17,6 +15,12 @@ class HomeControler extends BaseControler
 
     public function home()
     {
+        if (Session::getInstance()->timerFini())
+        {
+            $this->showp("../endings/badInding.php");
+            return;
+        }
+
         $this->showp("homeView.php");
     }
 

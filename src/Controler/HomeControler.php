@@ -30,13 +30,14 @@ class HomeControler extends BaseControler
     {
         $code = $_POST["code"];
 
-        if ($code == "1234")
+        if ($code == Session::getInstance()->get("mdp1")."73422")
         {
-            $this->showp("codepasbon.php");
+            Session::getInstance()->destroy();
+            $this->showp("codebon.php");
         }
         else
         {
-            $this->showp("codebon.php");
+            $this->showp("codepasbon.php");
         }
     }
 

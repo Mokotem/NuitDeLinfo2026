@@ -3,6 +3,7 @@
 namespace NDI\Controler;
 
 use NDI\Modele\Conjecture;
+use NDI\Modele\Cookie;
 use NDI\Modele\Session;
 use NDI\Service\PuzzleEncryptage;
 use NDI\Service\SolveurConjecture;
@@ -50,6 +51,8 @@ class SalleControler extends BaseControler
             $conjecture = $resolv->resoudre($nom);
         }
 
+        Cookie::enregistrer("mdp2", Session::getInstance()->get("mdp2"), 1);
+
         $this->showp("salle3/salle3.php",
         [
             "resconjecture" => $conjecture,
@@ -59,11 +62,14 @@ class SalleControler extends BaseControler
 
     private function salle1()
     {
-        $code = Session::getInstance()->get("mdp2");
+        $code = Session::getInstance()->get("mdp1");
+
+        $encr = new PuzzleEncryptage();
+        $codeChiffre = $encr->encrypt($code);
 
         $this->showp("salle1/salle1.php",
         [
-            "code" => $code
+            "code" => $codeChiffre
         ]);
     }
     public function salle4()

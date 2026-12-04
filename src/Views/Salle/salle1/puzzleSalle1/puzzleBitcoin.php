@@ -1,10 +1,12 @@
 <?php
 
-
+/**
+ * @var string $code
+ */
 ?>
 
 <div class="escape">
-    <h3>Escape room:</h3>
+    <h2>Cyber Escape Challenge</h2>
     <p>
         un mot a été chiffré sur la page, trouver le mot d'origine afin de reconstituer le mot de passe
     </p>

@@ -10,8 +10,6 @@ use \NDI\Modele\Conjecture;
 
 
 $annee = 2034;
-
-echo $conjecture;
 ?>
 
 <h1>
@@ -84,7 +82,7 @@ echo $conjecture;
 
             await sleep(2000);
 
-            titleconjecture.innerHTML = conjecture;
+            titleconjecture.textContent = conjecture;
             divresultat.classList.add(resultat);
 
             if (resultat == "vrai")
@@ -110,4 +108,5 @@ echo $conjecture;
 </form>
 <div class="blockline item">
     <img src="web/content/futaba1.png"/>
+    <a href="https://x.com/futabadoodles/status/2123866291903897909?a=sQC6uBekdaS7ulAdl5Y&s=20">@futabadoodles</a>
 </div>

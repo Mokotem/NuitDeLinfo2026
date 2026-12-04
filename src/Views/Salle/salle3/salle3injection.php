@@ -10,10 +10,10 @@
         En inspectant le code de cette page web, vous vous rendez compte qu'il existe une injection javascript:
     </p>
     <xmp>
-        let conjecture = '<?=htmlspecialchars($conjecture)?>';
+        let conjecture = '<?=$conjecture?>';
     </xmp>
     <p>
-        où <strong><?=htmlspecialchars($conjecture)?></strong> est le champ à remplir.
+        où <strong><?=$conjecture?></strong> est le champ à remplir.
     </p>
     <p>
         En écoutant les discussions lors de la nuit de l'info,

@@ -1,6 +1,7 @@
 function afficher(truc)
 {
-    document.getElementById("idmessage").innerText = truc;
+    document.getElementById("idmessage").innerText =
+        "code secret: " + truc;
 }
 
-codeSuperSecret = sessionStorage.getItem("mdp2");
+codeSuperSecret = 73422;

@@ -3,6 +3,7 @@
 namespace NDI\Controler;
 
 use NDI\Modele\Conjecture;
+use NDI\Modele\Session;
 use NDI\Service\PuzzleEncryptage;
 use NDI\Service\SolveurConjecture;
 
@@ -58,9 +59,7 @@ class SalleControler extends BaseControler
 
     private function salle1()
     {
-        $solveur = new PuzzleEncryptage("salut","az");
-
-        $code = $solveur->encrypt();
+        $code = Session::getInstance()->get("mdp2");
 
         $this->showp("salle1/salle1.php",
         [

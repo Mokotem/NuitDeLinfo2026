@@ -5,15 +5,27 @@ namespace NDI\Service;
 class PuzzleEncryptage
 {
     //chiffrement
-    private $solution;
-    private $cle;
-    public function __construct($solution, $key)
+    private array $mots;
+    public function __construct()
     {
-    $this->solution = $solution;
-    }
-    public function encrypt(){
-        return str_shuffle($this->solution);
+        $this->mots = [
+            "Bitcoin",
+            "pseudonyme",
+            "blockchain",
+            "transactions",
+            "mineurs",
+            "utilisateur",
+            "futaba"
+        ];
     }
 
+    public function motAleatoir() : string
+    {
+        return $this->mots[rand(0, count($this->mots) - 1)];
+    }
 
+    public function encrypt(string $truc)
+    {
+        return str_shuffle($truc);
+    }
 }

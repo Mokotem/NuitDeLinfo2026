@@ -10,6 +10,8 @@ use \NDI\Modele\Conjecture;
 
 
 $annee = 2034;
+
+echo $conjecture;
 ?>
 
 <h1>
@@ -45,7 +47,7 @@ $annee = 2034;
                name="conjecture"
                placeholder="écrire une conjecture"
                max="128"
-               value="<?=$resconjecture == Conjecture::Aucun ? '' : htmlspecialchars($conjecture)?>"
+               value="<?=$resconjecture == Conjecture::Aucun ? '' : $conjecture?>"
         />
         <p id="idmessage"></p>
     </div>

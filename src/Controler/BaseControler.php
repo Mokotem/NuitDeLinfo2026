@@ -93,9 +93,7 @@ abstract class BaseControler
         {
             $_title = "$directory";
             require __DIR__ . "/../Views/header.php";
-
             extract($args);
-
             $bodyPath = __DIR__ . "/../Views/" . $directory . "/$page";
             require(__DIR__ . "/../Views/" . $directory . "/layout.php");
         }

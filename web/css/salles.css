@@ -1,0 +1,39 @@
+
+
+.escape
+{
+    border-color: rgb(0, 255, 128);
+    color: rgb(0, 128, 64);
+    border: solid;
+    border-width: 4px;
+    padding: 4px;
+}
+
+#resultatConjecture
+{
+    width: 360px;
+    height: 240px;
+    margin: 0px auto;
+    background-color: antiquewhite;
+
+    border: solid;
+    border-width: 4px;
+}
+
+#resultatConjecture.vrai
+{
+    border-color: green;
+}
+
+#resultatConjecture.faux
+{
+    border-color: red;
+}
+
+#resultatConjecture div
+{
+    text-align: center;
+    vertical-align: middle;
+    line-height: 240px;
+}
+

@@ -3,6 +3,7 @@
 namespace NDI\Modele;
 
 use NDI\lib\Timer;
+use NDI\Service\PuzzleEncryptage;
 
 class Session
 {
@@ -21,6 +22,12 @@ class Session
         {
             session_unset();
             $this->set("escape", false);
+
+            $enc = new PuzzleEncryptage();
+            $this->set("mdp1", $enc->motAleatoir());
+
+            $code = rand(10000, 99999);
+            $this->set("mdp2", $code);
         }
 
         $_SESSION["lastConnexion"] = time();

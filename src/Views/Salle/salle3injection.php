@@ -18,7 +18,7 @@
     <p>
         En écoutant les discussions lors de la nuit de l'info,
         vous êtes au courrant de l'existance d'une variable 'codeSuperSecret'
-        qui est dans la meme portée que l'injectio.
+        qui est dans la meme portée que l'injection.
     </p>
     <p>
         <strong>Pour obtenir le code de la salle 3:</strong>

@@ -12,3 +12,7 @@
 
 <script src="web/scripts/Timer.js">
 </script>
+
+
+<script src="web/scripts/Timer.js">
+</script>

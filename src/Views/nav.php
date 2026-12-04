@@ -9,6 +9,17 @@ use NDI\Modele\Session;
     </div>
 
     <div>
-        <a href="?bro=debugTimer">Timer</a>
+        <a href="?bro=home&action=escape">Cyber Escape Challenge</a>
     </div>
+<?php
+if (Session::getInstance()->estEnEscapeRoom())
+{
+include __DIR__."/timer.php";
+}
+else
+{
+
+}
+    echo "<a href='?bro=home&action=quitescape'>Quiter l'escape game</a>";
+?>
 </nav>

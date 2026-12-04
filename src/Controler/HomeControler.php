@@ -3,6 +3,7 @@
 namespace NDI\Controler;
 
 use NDI\Controler\BaseControler;
+use NDI\Modele\Session;
 
 
 class HomeControler extends BaseControler
@@ -19,8 +20,16 @@ class HomeControler extends BaseControler
         $this->showp("homeView.php");
     }
 
-    public function debugTimer(){
-        $this->showp("TimerDebug.php");
+    public function escape()
+    {
+        Session::getInstance()->startEscapeRoom();
+        $this->defaultAction();
+    }
+
+    public function quitescape()
+    {
+        Session::getInstance()->destroy();
+        $this->defaultAction();
     }
 
     /**

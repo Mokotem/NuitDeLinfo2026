@@ -3,6 +3,7 @@
 namespace NDI\Controler;
 
 use NDI\Modele\Conjecture;
+use NDI\Service\PuzzleEncryptage;
 use NDI\Service\SolveurConjecture;
 
 class SalleControler extends BaseControler
@@ -19,6 +20,7 @@ class SalleControler extends BaseControler
             switch ($_GET["num"])
             {
                 case "1":
+                    $this->salle1();
                     return;
                 case "2":
                     return;
@@ -46,10 +48,20 @@ class SalleControler extends BaseControler
             $conjecture = $resolv->resoudre($nom);
         }
 
-        $this->showp("salle3.php",
+        $this->showp("salle3/salle3.php",
         [
             "resconjecture" => $conjecture,
             "conjecture" => $nom
+        ]);
+    }
+
+    private function salle1()
+    {
+        $solveur = new PuzzleEncryptage("salut","az");
+
+        $this->showp("salle1/salle1.php",
+        [
+
         ]);
     }
 }

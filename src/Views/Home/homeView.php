@@ -9,6 +9,9 @@
     <h2>
         Section 1
     </h2>
+    <a href="?bro=salle&num=1">
+        2006 - 2015: Résolveur De conjecture mathématique
+    </a>
     <a href="?bro=salle&num=3">
         2036 - 2046: R�solveur De conjecture math�matique
     </a>

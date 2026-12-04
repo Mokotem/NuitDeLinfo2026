@@ -5,15 +5,20 @@ body
     background-color: rgb(196, 196, 196);
 }
 
+#timer
+{
+    font-size: 96px;
+}
+
 main
 {
     display: flex;
     gap: 16px;
-
     justify-content: center;
     width: fit-content;
     margin: 0px auto;
 }
+
 body > div
 {
     width: fit-content;

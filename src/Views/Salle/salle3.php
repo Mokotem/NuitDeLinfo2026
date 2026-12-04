@@ -100,6 +100,12 @@ $annee = 2034;
     </script>
 
     <?php
-    include __DIR__."/salle3injection.php"
+    if (\NDI\Modele\Session::getInstance()->estEnEscapeRoom())
+    {
+        include __DIR__."/salle3injection.php";
+    }
     ?>
 </form>
+<div class="blockline item">
+    <img src="web/content/futaba1.png"/>
+</div>

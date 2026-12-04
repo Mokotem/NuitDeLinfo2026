@@ -26,6 +26,20 @@ class HomeControler extends BaseControler
         $this->defaultAction();
     }
 
+    public function codecyber()
+    {
+        $code = $_POST["code"];
+
+        if ($code == "1234")
+        {
+            $this->showp("codepasbon.php");
+        }
+        else
+        {
+            $this->showp("codebon.php");
+        }
+    }
+
     public function quitescape()
     {
         Session::getInstance()->destroy();

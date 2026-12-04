@@ -5,7 +5,7 @@
 ?>
 
 <div class="escape">
-    <h3>Escape room:</h3>
+    <h2>Cyber Escape Challenge </h2>
     <p>
         En inspectant le code de cette page web, vous vous rendez compte qu'il existe une injection javascript:
     </p>

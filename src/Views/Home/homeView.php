@@ -10,7 +10,7 @@
         Section 1
     </h2>
     <a href="?bro=salle&num=3">
-        2036 - 2046: R�solveur De conjecture math�matique
+        2036 - 2046: Résolveur De conjecture mathématique
     </a>
 
 </section>

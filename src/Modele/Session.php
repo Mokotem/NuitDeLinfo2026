@@ -2,6 +2,8 @@
 
 namespace NDI\Modele;
 
+use NDI\lib\Timer;
+
 class Session
 {
     private static ?Session $instance = null;
@@ -15,20 +17,33 @@ class Session
             throw new \Exception("La session n'a pas réussi à démarrer.");
         }
 
-        if (!isset($_SESSION["lastConnexion"]) || time() - $_SESSION["lastConnexion"] > 86400)
+        if (!isset($_SESSION["lastConnexion"]) || time() - $_SESSION["lastConnexion"] > 14400)  // 4 heures
         {
             session_unset();
+            $this->set("escape", false);
         }
 
         $_SESSION["lastConnexion"] = time();
     }
 
-    public function active() : bool
+    public function estEnEscapeRoom() : bool
     {
-        return $this->has("idPlayer");
+        return $this->get("escape");
     }
 
-    public static function get() : Session
+    public function startEscapeRoom()
+    {
+        $this->set("escape", true);
+        Timer::getInstance()->reset();
+    }
+
+    public function timerFini()
+    {
+        return $this->estEnEscapeRoom()
+            && Timer::timerFinished();
+    }
+
+    public static function getInstance() : Session
     {
         if (is_null(Session::$instance))
             Session::$instance = new Session();
@@ -40,19 +55,17 @@ class Session
         return isset($_SESSION[$nom]);
     }
 
+    public function set(string $nom, $value) : void{
+        $_SESSION[$nom] = $value;
+    }
+
+    public function get(string $nom){
+        return $_SESSION[$nom] ?? null;
+    }
+
     public function id() : int
     {
         return $_SESSION["idPlayer"] ?? -1;
-    }
-
-    public function money() : int
-    {
-        return $_SESSION["money"] ?? -1;
-    }
-
-    public function setId(int $value) : void
-    {
-        $_SESSION["idPlayer"] = $value;
     }
 
     public function destroy() : void

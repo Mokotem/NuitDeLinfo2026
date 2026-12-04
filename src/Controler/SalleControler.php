@@ -60,9 +60,11 @@ class SalleControler extends BaseControler
     {
         $solveur = new PuzzleEncryptage("salut","az");
 
+        $code = $solveur->encrypt();
+
         $this->showp("salle1/salle1.php",
         [
-
+            "code" => $code
         ]);
     }
     public function salle4()

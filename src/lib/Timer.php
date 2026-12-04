@@ -11,7 +11,7 @@ class Timer
     public static function getInstance(): Timer
     {
         if (!isset(self::$instance)) {
-            self::startTimer(0, 30, 0);
+            self::startTimer(0, 10, 0);
         }
         return self::$instance;
     }
@@ -23,7 +23,7 @@ class Timer
 
     public static function timerFinished(): bool
     {
-        return time() - Session::getInstance()->get(Timer::$nomCleTimespandFin) <= 0;
+        return Session::getInstance()->get(Timer::$nomCleTimespandFin) - time() <= 0;
     }
 
     public function reset()

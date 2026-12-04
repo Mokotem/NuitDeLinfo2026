@@ -15,9 +15,8 @@ class HomeControler extends BaseControler
 
     public function home()
     {
-        if (Session::getInstance()->timerFini())
+        if ($this->checkTimer())
         {
-            $this->showp("../endings/badInding.php");
             return;
         }
 
@@ -26,12 +25,20 @@ class HomeControler extends BaseControler
 
     public function escape()
     {
+        if ($this->checkTimer())
+        {
+            return;
+        }
         Session::getInstance()->startEscapeRoom();
         $this->defaultAction();
     }
 
     public function codecyber()
     {
+        if ($this->checkTimer())
+        {
+            return;
+        }
         $code = $_POST["code"];
 
         if ($code == Session::getInstance()->get("mdp1")."73422")

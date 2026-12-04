@@ -68,9 +68,6 @@ abstract class BaseControler
 
     protected function showp(string $page, array $args = [])
     {
-        if(Session::getInstance()->timerFini()){
-        }
-
         foreach ($args as $keys => $v)
         {
             $this->args[$keys] = $v;
@@ -78,6 +75,17 @@ abstract class BaseControler
 
         BaseControler::showPage($this->directory, $page, $this->args);
         $this->args = [];
+    }
+
+    protected function checkTimer() : bool
+    {
+        if (Session::getInstance()->timerFini())
+        {
+            Session::getInstance()->destroy();
+            $this->showp("../endings/badInding.php");
+            return true;
+        }
+        return false;
     }
 
     private static function showPage(string $directory, string $page, array $args = [])

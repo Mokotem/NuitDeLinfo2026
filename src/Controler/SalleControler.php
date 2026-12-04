@@ -17,9 +17,8 @@ class SalleControler extends BaseControler
 
     public function defaultAction()
     {
-        if (Session::getInstance()->timerFini())
+        if ($this->checkTimer())
         {
-            $this->showp("../endings/badInding.php");
             return;
         }
 
@@ -48,9 +47,8 @@ class SalleControler extends BaseControler
 
     public function salle3()
     {
-        if (Session::getInstance()->timerFini())
+        if ($this->checkTimer())
         {
-            $this->showp("../endings/badInding.php");
             return;
         }
 
@@ -74,9 +72,8 @@ class SalleControler extends BaseControler
 
     private function salle1()
     {
-        if (Session::getInstance()->timerFini())
+        if ($this->checkTimer())
         {
-            $this->showp("../endings/badInding.php");
             return;
         }
 

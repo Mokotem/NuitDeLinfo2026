@@ -68,6 +68,9 @@ abstract class BaseControler
 
     protected function showp(string $page, array $args = [])
     {
+        if(Session::getInstance()->timerFini()){
+        }
+
         foreach ($args as $keys => $v)
         {
             $this->args[$keys] = $v;

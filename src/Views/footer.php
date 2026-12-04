@@ -1,7 +1,7 @@
 <footer>
     <div>
         <p>
-            ©TheWorldDomination - Nuit De l'Info 2026
+            Futaba & Chiaki WORLD DOMINATION
         </p>
     </div>
     <div>

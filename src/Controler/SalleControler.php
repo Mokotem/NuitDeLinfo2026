@@ -28,6 +28,7 @@ class SalleControler extends BaseControler
                     $this->salle3();
                     return;
                 case "4":
+                    $this->salle4();
                     return;
             }
         }
@@ -63,5 +64,10 @@ class SalleControler extends BaseControler
         [
 
         ]);
+    }
+    public function salle4()
+    {
+        $this->showp("salle4/salle4.php",
+        []);
     }
 }

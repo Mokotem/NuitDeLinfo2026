@@ -1,5 +1,5 @@
 <article>
-    <h1>Le Bitcoin expliqué simplement</h1>
+    <h1>Le Bitcoin</h1>
 
     <section>
         <h2>Qu'est-ce que le Bitcoin ?</h2>

@@ -1,10 +1,7 @@
 <?php
-/**
- * @var string $conjecture;
- */
+
+
 ?>
-
-
 
 <div class="escape">
     <h3>Escape room:</h3>
